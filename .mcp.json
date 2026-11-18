@@ -6,7 +6,8 @@
         "proxmox-mcp-plus"
       ],
       "env": {
-        "PROXMOX_MCP_CONFIG": "${HOME}/.config/proxmox-mcp/config.json"
+        "PROXMOX_MCP_CONFIG": "${HOME}/.config/proxmox-mcp/config.json",
+        "PROXMOX_JOBS_SQLITE_PATH": "${HOME}/.cache/proxmox-mcp/jobs.sqlite3"
       }
     },
     "kubernetes": {
