@@ -15,7 +15,7 @@
         label: "Hypervisor"
         icon: proxmox.png
         href: https://walle.bun-bull.ts.net
-        description: "walle PVE 9.2"
+        description: "walle"
         widget:
           type: proxmox
           # 자가서명 8006은 Node fetch TLS 검증 실패 — Tailscale Serve 443(유효 인증서) 경유

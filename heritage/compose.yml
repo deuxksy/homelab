@@ -18,6 +18,8 @@ services:
     env_file:
       - .env
     network_mode: host
+    dns:
+      - 100.100.100.100
     environment:
       - PUID=1000
       - PGID=996
